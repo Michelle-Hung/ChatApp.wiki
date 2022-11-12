@@ -8,6 +8,7 @@ ngrok http <FrontendLocalUrl> // expose a local https server
 ngrok http http://localhost:8080/ --host-header="localhost:8080"
 ```
 > reference:
+[ngrok](https://ngrok.com), 
 [Solve the problem during publish localhost with ngrok](https://stackoverflow.com/questions/69405582/solve-the-problem-during-publish-localhost-with-ngrok), 
 [打穿網路限制架設 server — ngrok](https://medium.com/@neo_kusanagi/breakthrough-network-limit-setup-server-using-ngrok-be37b8e3bc78)
 
