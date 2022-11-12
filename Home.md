@@ -7,7 +7,7 @@ ngrok http <FrontendLocalUrl> // expose a local https server
 // if set localhost url, it may need to set host-header
 ngrok http http://localhost:8080/ --host-header="localhost:8080"
 ```
-> reference:
+Reference:
 [ngrok](https://ngrok.com), 
 [Solve the problem during publish localhost with ngrok](https://stackoverflow.com/questions/69405582/solve-the-problem-during-publish-localhost-with-ngrok), 
 [打穿網路限制架設 server — ngrok](https://medium.com/@neo_kusanagi/breakthrough-network-limit-setup-server-using-ngrok-be37b8e3bc78)
@@ -27,7 +27,7 @@ Run the image with Asp.net core for HTTPS
 docker pull mcr.microsoft.com/dotnet/samples:aspnetapp
 docker run --rm -it -p 8000:80 -p 8001:443 -e ASPNETCORE_URLS="https://+;http://+" -e ASPNETCORE_HTTPS_PORT=8001 -e ASPNETCORE_Kestrel__Certificates__Default__Password="<CREDENTIAL_PLACEHOLDER>" -e ASPNETCORE_Kestrel__Certificates__Default__Path=/https/aspnetapp.pfx -v ${HOME}/.aspnet/https:/https/ < IMAGE >
 ```
-reference: [Hosting ASP.NET Core images with Docker over HTTPS - Microsoft](https://learn.microsoft.com/en-us/aspnet/core/security/docker-https?view=aspnetcore-7.0)
+Reference: [Hosting ASP.NET Core images with Docker over HTTPS - Microsoft](https://learn.microsoft.com/en-us/aspnet/core/security/docker-https?view=aspnetcore-7.0)
 
 ## How to run multiple npm scripts in difference terminal tab
 `install npm-run-all ttab --save-dev`
